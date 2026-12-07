@@ -4,6 +4,6 @@ allowBuilds:
   sharp: true
   workerd: true
 catalog:
-  "@biomejs/biome": 2.6.9
-  fallow: 3.49.0
-  wrangler: 4.168.0
+  "@biomejs/biome": 2.6.10
+  fallow: 3.53.0
+  wrangler: 4.171.0
