@@ -7,7 +7,8 @@
       "biome.jsonc",
       "package.json",
       "pnpm-workspace.yaml",
-      "wrangler.jsonc"
+      "cloudflare.config.ts",
+      "vite.config.ts"
     ]
   },
   "vcs": {

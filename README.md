@@ -18,7 +18,6 @@ Renovate による Action の更新では、lockfile も再生成されます。
 - clean
 
 ```sh { name=clean }
-find . -name '.wrangler' -type d -prune -exec rm -rf '{}' +
 find . -name 'node_modules' -type d -prune -exec rm -rf '{}' +
 find . -name 'pnpm-lock.yaml' -type f -prune -exec rm -rf '{}' +
 ```

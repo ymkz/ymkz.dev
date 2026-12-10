@@ -1,6 +1,0 @@
-{
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "ymkz-dev",
-  "compatibility_date": "2025-03-21",
-  "assets": { "directory": "public" }
-}
